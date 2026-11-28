@@ -1,0 +1,22 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Secrets / Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+
+# Dependencies / Build / Database
+node_modules/
+dist/
+.space-build/
+server/dist/
+*.db
+*.sqlite
